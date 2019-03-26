@@ -4,3 +4,4 @@ I will try and give information here so not to clutter the initial readme.
 
 # Installing
 * [Linux](https://github.com/pbrink231/plex_top_playlists/wiki/Linux-Setup-and-Update)
+* [Windows](https://github.com/pbrink231/plex_top_playlists/wiki/Windows-Setup-and-Update)
