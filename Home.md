@@ -8,4 +8,4 @@ I will try and give information here so not to clutter the initial readme.
 
 # Output Example
 
-![movie list](/images/Movie-Output-example.PNG)
+![movie list](images/Movie-Output-example.PNG)
