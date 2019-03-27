@@ -9,18 +9,18 @@ python --version
 ```
 pip --version
 ```
-[Download the latest .zip release file](https://github.com/pbrink231/plex_top_playlists/archive/v2.3.zip)
 
-Extract it to a folder you want.
+Go to a directory where you want the folder
 
-In a terminal navigate to that folder where you see plex_playlist_update.py
+```
+git clone https://github.com/pbrink231/plex_top_playlists.git
+cd plex_top_playlists
+```
 
-Add required librarys (try the first one)
+Add required librarys
 
 ```
 pip install -r requirements.txt
-or
-pip install requests xmltodict parse configparser lxml plexapi urllib2
 ```
 
 Copy `settings.ini.example` to `settings.ini`
@@ -35,9 +35,19 @@ run with:
 ```
 python plex_playlist_update.py run
 ```
-To see available commands just leave argument off or put help
+To see available commands just leave argumentments off
 ```
-python plex_playlist_update.py help
+python plex_playlist_update.py
 ```
+
+# Updating
+
+Go into your plex_top_playlist folder
+
+```
+git pull
+```
+
+# Automating
 
 You can automate this in windows with the task scheduler.  Please do not run every couple of minutes.  That is for Trakt.  I usually run it once at some time late at night.  This will be working your server also so finding a time that no one is watching will be best.
