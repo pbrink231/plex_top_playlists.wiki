@@ -15,13 +15,11 @@ Upgrade pip
 sudo pip3 install --upgrade pip
 ```
 
-Download the latest release.  Creating separate folder will make for easier updating in the future.
+Clone the repository.  Be in a place where you want the folder to reside.
 
 ```bash
-curl -sL https://github.com/pbrink231/plex_top_playlists/archive/v2.3.tar.gz | tar xz
-mkdir top_playlist
-cp -R plex_top_playlists-2.3/* top_playlist/
-cd top_playlist
+git clone https://github.com/pbrink231/plex_top_playlists.git
+cd plex_top_playlists
 ```
 
 Install needed pip modules:
@@ -58,13 +56,10 @@ python3 ./plex_playlist_update.py help
 
 ## Updating - Linux
 
-This is in the parent folder where your script is.  Assuming you have it all in folder `top_playlist`
+Go into the plex_top_playlist folder
 ```bash
-curl -sL https://github.com/pbrink231/plex_top_playlists/archive/v2.3.tar.gz | tar xz
-cp -R plex_top_playlists-2.3/* top_playlist/
+git pull
 ```
-
-
 # Make script run nightly
 
 ```bash
