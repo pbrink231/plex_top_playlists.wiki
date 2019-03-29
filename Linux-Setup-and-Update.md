@@ -71,3 +71,8 @@ Add this line to the bottom of the file (will run at 4:05 am every day)
 ```bash
 5 4 * * * python3 /usr/scripts/plex_playlist_update.py run
 ```
+
+# Obtain neccessary keys
+* [Plex](https://github.com/pbrink231/plex_top_playlists/wiki/Plex-token))
+* [Trakt](https://github.com/pbrink231/plex_top_playlists/wiki/Trakt-token))
+* [Discord](https://github.com/pbrink231/plex_top_playlists/wiki/Discord-token))

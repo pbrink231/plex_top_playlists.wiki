@@ -51,3 +51,8 @@ git pull
 # Automating
 
 You can automate this in windows with the task scheduler.  Please do not run every couple of minutes.  That is for Trakt.  I usually run it once at some time late at night.  This will be working your server also so finding a time that no one is watching will be best.
+
+# Obtain neccessary keys
+* [Plex](https://github.com/pbrink231/plex_top_playlists/wiki/Plex-token))
+* [Trakt](https://github.com/pbrink231/plex_top_playlists/wiki/Trakt-token))
+* [Discord](https://github.com/pbrink231/plex_top_playlists/wiki/Discord-token))
