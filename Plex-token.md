@@ -11,5 +11,5 @@ This page will show you how to view your xml to see that link you grab your toke
 https://support.plex.tv/hc/en-us/articles/201998867
 
 # Obtain neccessary keys
-* [Trakt](https://github.com/pbrink231/plex_top_playlists/wiki/Trakt-token))
-* [Discord](https://github.com/pbrink231/plex_top_playlists/wiki/Discord-token))
+* [Trakt](https://github.com/pbrink231/plex_top_playlists/wiki/Trakt-token)
+* [Discord](https://github.com/pbrink231/plex_top_playlists/wiki/Discord-token)
