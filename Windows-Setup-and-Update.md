@@ -43,9 +43,13 @@ python plex_playlist_update.py
 # Updating
 
 Go into your plex_top_playlist folder
-
 ```
 git pull
+```
+
+Update requirements
+```bash
+pip3 install -r requirements.txt --upgrade
 ```
 
 # Automating

@@ -60,6 +60,12 @@ Go into the plex_top_playlist folder
 ```bash
 git pull
 ```
+
+Update requirements
+```bash
+pip3 install -r requirements.txt --upgrade
+```
+
 # Make script run nightly
 
 ```bash
